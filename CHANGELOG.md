@@ -3,6 +3,29 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.4.4](https://github.com/sorinirimies/pi-context-diet/releases/tag/v0.4.4) — 2026-12-22
+
+
+### 🐛 Fixes
+
+- **ci:** Override vulnerable semver dependency ([`4e4715c`](https://github.com/sorinirimies/pi-context-diet/commit/4e4715cd3760fd35d4548fd988a58cd6e04dff67))
+
+### 🔧 Build & CI
+
+- Mirror the default branch and tags to Codeberg ([`ca4d6fe`](https://github.com/sorinirimies/pi-context-diet/commit/ca4d6fe7f18a431168dbf40472bdc3d263a90670))
+- Skip the Git LFS pre-push check when mirroring to Codeberg ([`e157fe1`](https://github.com/sorinirimies/pi-context-diet/commit/e157fe1a3cd4c0cdb7653696f1412c6b319f0b26))
+- **deps:** Bump Gitea workflow actions ([`e20b0f2`](https://github.com/sorinirimies/pi-context-diet/commit/e20b0f21c9098170c45ed9170acc19dac28b3b6a))
+- Move Codeberg mirror push into a tested nu script ([`48bc3c2`](https://github.com/sorinirimies/pi-context-diet/commit/48bc3c27fe49fe290323347af339d7356c4f3dfb))
+- **deps:** Bump taiki-e/install-action from 2.90.11 to 2.90.17 (#14) ([`d632721`](https://github.com/sorinirimies/pi-context-diet/commit/d63272127d1989eb30de7b17623a17821f8d164a))
+- **deps:** Bump taiki-e/install-action from 2.90.17 to 2.90.19 (#15) ([`eb0d73e`](https://github.com/sorinirimies/pi-context-diet/commit/eb0d73efbd37c6eb01a34765b8c59c4378f278a2))
+- **deps:** Bump Gitea workflow actions ([`9e75af4`](https://github.com/sorinirimies/pi-context-diet/commit/9e75af4fa69b9e88df045a127bf4d00ca69091bf))
+- **deps:** Bump taiki-e/install-action from 2.90.19 to 2.91.3 (#16) ([`b27bdc8`](https://github.com/sorinirimies/pi-context-diet/commit/b27bdc875f22143dfa425b93bf56b8fbf89ec2b3))
+- **deps:** Bump Gitea workflow actions ([`773c76d`](https://github.com/sorinirimies/pi-context-diet/commit/773c76df51ffe04a8fa63fdc78ba702110841029))
+- **deps:** Bump actions/setup-node from 7.1.0 to 7.2.0 (#13) ([`e9add7f`](https://github.com/sorinirimies/pi-context-diet/commit/e9add7fe229fa2537ed76ff1fd755f4b9da456c4))
+
+### 🧹 Chores
+
+- **license:** Dual license under MIT OR Apache-2.0 ([`58b1774`](https://github.com/sorinirimies/pi-context-diet/commit/58b1774dc80f26dd9cd7110c92ed23bd59b4ec27))
 ## [0.4.3](https://github.com/sorinirimies/pi-context-diet/releases/tag/v0.4.3) — 2026-12-05
 
 
